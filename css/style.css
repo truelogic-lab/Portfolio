@@ -779,3 +779,13 @@ img {
 @keyframes spinnerHide {
     to { opacity: 0; visibility: hidden; pointer-events: none; }
 }
+
+@media (max-width: 575.98px) {
+    .whatsapp-btn {
+        left: 15px;
+        bottom: 15px;
+        width: 44px;
+        height: 44px;
+        font-size: 20px;
+    }
+}
