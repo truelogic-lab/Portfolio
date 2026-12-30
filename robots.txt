@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://musungu.co.ke/sitemap.xml
