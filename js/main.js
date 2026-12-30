@@ -124,3 +124,18 @@
     
 })(jQuery);
 
+
+// Ensure Lightbox's injected close link is crawlable (has href)
+document.addEventListener('DOMContentLoaded', function () {
+    var fixLbClose = function () {
+        document.querySelectorAll('a.lb-close').forEach(function (a) {
+            if (!a.hasAttribute('href')) {
+                a.setAttribute('href', '#');
+                a.setAttribute('role', 'button');
+                a.setAttribute('aria-label', 'Close image viewer');
+            }
+        });
+    };
+    fixLbClose();
+    new MutationObserver(fixLbClose).observe(document.body, { childList: true, subtree: true });
+});
