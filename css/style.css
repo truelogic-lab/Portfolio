@@ -771,3 +771,11 @@ img {
     color: #fff;
     transform: scale(1.08);
 }
+
+/* Auto-hide spinner so it never blocks content if JS is slow */
+#spinner.show {
+    animation: spinnerHide 0.3s ease 0.3s forwards;
+}
+@keyframes spinnerHide {
+    to { opacity: 0; visibility: hidden; pointer-events: none; }
+}
